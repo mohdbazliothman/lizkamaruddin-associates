@@ -94,7 +94,7 @@ export default function TeamPage() {
           <div className="grid gap-2">
             <p className="inline-flex items-center gap-2">
               <Mail className="h-4 w-4 text-emerald" aria-hidden="true" />
-              hello@lizkamaruddin.com
+              hello@lizkamaruddinassociates.com
             </p>
             <p>&copy; {year} Liz Kamaruddin & Associates. All rights reserved.</p>
           </div>
