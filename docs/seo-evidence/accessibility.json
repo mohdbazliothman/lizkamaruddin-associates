@@ -1,0 +1,316 @@
+[
+  {
+    "route": "/",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "nodes": [
+          {
+            "target": [
+              ".h-full[data-scroll-reveal=\"\"]:nth-child(1) > .hover\\:border-gold\\/45.shadow-\\[0_1px_0_rgba\\(8\\,17\\,31\\,0\\.03\\)\\].duration-300 > .sm\\:p-7.p-6.bg-white > .tracking-\\[0\\.2em\\].text-gold.text-xs"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".h-full[data-scroll-reveal=\"\"]:nth-child(2) > .hover\\:border-gold\\/45.shadow-\\[0_1px_0_rgba\\(8\\,17\\,31\\,0\\.03\\)\\].duration-300 > .sm\\:p-7.p-6.bg-white > .tracking-\\[0\\.2em\\].text-gold.text-xs"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".h-full[data-scroll-reveal=\"\"]:nth-child(3) > .hover\\:border-gold\\/45.shadow-\\[0_1px_0_rgba\\(8\\,17\\,31\\,0\\.03\\)\\].duration-300 > .sm\\:p-7.p-6.bg-white > .tracking-\\[0\\.2em\\].text-gold.text-xs"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".h-full[data-scroll-reveal=\"\"]:nth-child(4) > .hover\\:border-gold\\/45.shadow-\\[0_1px_0_rgba\\(8\\,17\\,31\\,0\\.03\\)\\].duration-300 > .sm\\:p-7.p-6.bg-white > .tracking-\\[0\\.2em\\].text-gold.text-xs"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".h-full[data-scroll-reveal=\"\"]:nth-child(5) > .hover\\:border-gold\\/45.shadow-\\[0_1px_0_rgba\\(8\\,17\\,31\\,0\\.03\\)\\].duration-300 > .sm\\:p-7.p-6.bg-white > .tracking-\\[0\\.2em\\].text-gold.text-xs"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".h-full[data-scroll-reveal=\"\"]:nth-child(6) > .hover\\:border-gold\\/45.shadow-\\[0_1px_0_rgba\\(8\\,17\\,31\\,0\\.03\\)\\].duration-300 > .sm\\:p-7.p-6.bg-white > .tracking-\\[0\\.2em\\].text-gold.text-xs"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".h-full[data-scroll-reveal=\"\"]:nth-child(1) > .min-h-\\[15rem\\].hover\\:bg-mist\\/70.duration-300 > .tracking-\\[0\\.18em\\].text-gold.text-xs"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".h-full[data-scroll-reveal=\"\"]:nth-child(2) > .min-h-\\[15rem\\].hover\\:bg-mist\\/70.duration-300 > .tracking-\\[0\\.18em\\].text-gold.text-xs"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".h-full[data-scroll-reveal=\"\"]:nth-child(3) > .min-h-\\[15rem\\].hover\\:bg-mist\\/70.duration-300 > .tracking-\\[0\\.18em\\].text-gold.text-xs"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".h-full[data-scroll-reveal=\"\"]:nth-child(4) > .min-h-\\[15rem\\].hover\\:bg-mist\\/70.duration-300 > .tracking-\\[0\\.18em\\].text-gold.text-xs"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".h-full[data-scroll-reveal=\"\"]:nth-child(5) > .min-h-\\[15rem\\].hover\\:bg-mist\\/70.duration-300 > .tracking-\\[0\\.18em\\].text-gold.text-xs"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".h-full[data-scroll-reveal=\"\"]:nth-child(6) > .min-h-\\[15rem\\].hover\\:bg-mist\\/70.duration-300 > .tracking-\\[0\\.18em\\].text-gold.text-xs"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "div[data-scroll-reveal=\"\"]:nth-child(1) > .sm\\:p-7.p-6 > .tracking-\\[0\\.2em\\].text-gold.text-xs"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "div[data-scroll-reveal=\"\"]:nth-child(2) > .sm\\:p-7.p-6 > .tracking-\\[0\\.2em\\].text-gold.text-xs"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "div[data-scroll-reveal=\"\"]:nth-child(3) > .sm\\:p-7.p-6 > .tracking-\\[0\\.2em\\].text-gold.text-xs"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "div[data-scroll-reveal=\"\"]:nth-child(4) > .sm\\:p-7.p-6 > .tracking-\\[0\\.2em\\].text-gold.text-xs"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".text-navy\\/60.mt-2.text-sm"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #707985, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".flex-wrap > a[href$=\"#about\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #707985, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".flex-wrap > .hover\\:text-emerald[href$=\"#expertise\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #707985, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".flex-wrap > .hover\\:text-emerald[href$=\"comms-academy\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #707985, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "a[href$=\"#team\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #707985, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".flex-wrap > a[href$=\"#clients\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #707985, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".flex-wrap > .hover\\:text-emerald[href$=\"#contact\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #707985, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "a[href=\"#\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #707985, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".lg\\:text-right > div > p:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #707985, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".lg\\:text-right > div > .mt-4"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #707985, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "route": "/team",
+    "violations": [],
+    "incomplete": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ]
+  },
+  {
+    "route": "/comms-academy",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "nodes": [
+          {
+            "target": [
+              "div[data-scroll-reveal=\"\"]:nth-child(1) > .h-full.py-8.transition-colors > .tracking-\\[0\\.2em\\].text-xs.uppercase"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "div[data-scroll-reveal=\"\"]:nth-child(2) > .h-full.py-8.transition-colors > .tracking-\\[0\\.2em\\].text-xs.uppercase"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "div[data-scroll-reveal=\"\"]:nth-child(3) > .h-full.py-8.transition-colors > .tracking-\\[0\\.2em\\].text-xs.uppercase"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "div[data-scroll-reveal=\"\"]:nth-child(4) > .h-full.py-8.transition-colors > .tracking-\\[0\\.2em\\].text-xs.uppercase"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "div[data-scroll-reveal=\"\"]:nth-child(1) > .gap-6.p-6.sm\\:p-8 > div > .tracking-\\[0\\.18em\\].text-xs.uppercase"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "div[data-scroll-reveal=\"\"]:nth-child(2) > .gap-6.p-6.sm\\:p-8 > div > .tracking-\\[0\\.18em\\].text-xs.uppercase"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "div[data-scroll-reveal=\"\"]:nth-child(3) > .gap-6.p-6.sm\\:p-8 > div > .tracking-\\[0\\.18em\\].text-xs.uppercase"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "div[data-scroll-reveal=\"\"]:nth-child(4) > .gap-6.p-6.sm\\:p-8 > div > .tracking-\\[0\\.18em\\].text-xs.uppercase"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "div[data-scroll-reveal=\"\"]:nth-child(5) > .gap-6.p-6.sm\\:p-8 > div > .tracking-\\[0\\.18em\\].text-xs.uppercase"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".mb-5.tracking-\\[0\\.24em\\].text-xs"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #b59358, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "route": "/courses",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "route": "/rsvp",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "nodes": [
+          {
+            "target": [
+              "li:nth-child(1) > time"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.07 (foreground color: #805f43, background color: #e2d7cb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "li:nth-child(2) > time"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.07 (foreground color: #805f43, background color: #e2d7cb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "li:nth-child(3) > time"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.07 (foreground color: #805f43, background color: #e2d7cb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "li:nth-child(3) > div > p"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.07 (foreground color: #805f43, background color: #e2d7cb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "li:nth-child(4) > time"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.07 (foreground color: #805f43, background color: #e2d7cb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "li:nth-child(4) > div > p"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.07 (foreground color: #805f43, background color: #e2d7cb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "li:nth-child(5) > time"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.07 (foreground color: #805f43, background color: #e2d7cb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ],
+    "incomplete": []
+  }
+]

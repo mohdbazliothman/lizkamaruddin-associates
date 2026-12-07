@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ArrowRight, Check, X } from "lucide-react";
+import Image from "next/image";
 
 type TeamMember = {
   id: string;
@@ -244,9 +245,13 @@ export function TeamReveal() {
                   isSelected ? "border-gold shadow-soft ring-2 ring-gold/25" : "border-line"
                 ].join(" ")}
               >
-                <img
+                <Image
                   src={member.image}
                   alt={member.imageAlt}
+                  width={800}
+                  height={800}
+                  sizes="(min-width: 1024px) 50vw, (min-width: 640px) 50vw, 100vw"
+                  quality={90}
                   loading="lazy"
                   className={[
                     "aspect-[4/5] w-full object-cover transition duration-500 ease-out motion-reduce:transition-none",

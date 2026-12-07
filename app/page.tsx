@@ -13,7 +13,8 @@ import {
   UsersRound,
   Workflow
 } from "lucide-react";
-import Script from "next/script";
+import { JsonLd } from "@/components/json-ld";
+import { HOME_TITLE, HOME_DESCRIPTION, SITE_URL, ORGANIZATION_ID, pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
 import { EnquiryForm } from "@/components/enquiry-form";
@@ -151,43 +152,22 @@ const industryExperience = [
   }
 ];
 
-const organisationSchema = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  name: "Liz Kamaruddin & Associates",
-  alternateName: "LK&A",
-  description:
-    "Boutique strategic communications advisory supporting boards, senior leaders and communication teams in reputation management, crisis preparedness, stakeholder engagement, coaching and capability development.",
-  email: "hello@lizkamaruddinassociates.com",
-  url: "https://www.example.com"
-};
-
-const personSchema = {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  name: "Liz Kamaruddin",
-  jobTitle: "Founder and Principal, Liz Kamaruddin & Associates",
-  worksFor: {
-    "@type": "Organization",
-    name: "Liz Kamaruddin & Associates"
-  }
-};
+export const metadata = pageMetadata("/", HOME_TITLE, HOME_DESCRIPTION);
 
 export default function Home() {
   const year = new Date().getFullYear();
 
   return (
     <main className="min-h-screen overflow-hidden">
-      <Script
-        id="organisation-schema"
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(organisationSchema) }}
-      />
-      <Script
-        id="person-schema-liz"
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
-      />
+      <JsonLd data={{ "@context": "https://schema.org", "@graph": [
+        { "@type": "Person", "@id": `${SITE_URL}/team#person-liz`, name: "Liz Kamaruddin",
+          jobTitle: "Founder and Principal", worksFor: { "@id": ORGANIZATION_ID }, url: `${SITE_URL}/team` },
+        ...advisoryServices.map((service, index) => ({
+          "@type": "Service", "@id": `${SITE_URL}/#service-${index + 1}`,
+          name: service.title, description: service.copy, serviceType: service.title,
+          provider: { "@id": ORGANIZATION_ID }, url: `${SITE_URL}/#expertise`
+        }))
+      ] }} />
       <SiteHeader />
 
       <section className="relative isolate px-5 pb-14 pt-28 sm:px-8 lg:px-10 lg:pb-20 lg:pt-32">
@@ -442,9 +422,13 @@ export default function Home() {
               className="group block overflow-hidden border border-line bg-white p-3 shadow-soft outline-none transition duration-300 hover:border-gold/60 focus-visible:ring-2 focus-visible:ring-emerald focus-visible:ring-offset-4"
             >
               <div className="relative overflow-hidden">
-                <img
+                <Image
                   src="/images/team/lka-team-group.png"
                   alt="Liz Kamaruddin & Associates team group portrait"
+                  width={1536}
+                  height={1024}
+                  sizes="(min-width: 1024px) 50vw, 100vw"
+                  quality={90}
                   className="aspect-[3/2] w-full bg-white object-contain object-center"
                   loading="lazy"
                 />
@@ -698,6 +682,10 @@ function Footer({ year }: { year: number }) {
           <img
             src="/lka-logo.png"
             alt="Liz Kamaruddin & Associates signature logo"
+            width={300}
+            height={300}
+            loading="lazy"
+            decoding="async"
             className="mb-6 h-24 w-auto max-w-full object-contain sm:h-28"
           />
           <p className="text-lg font-semibold text-ink">Liz Kamaruddin & Associates</p>

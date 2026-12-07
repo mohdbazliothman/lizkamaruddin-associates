@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 
 type ExpertPortraitProps = {
   src: string;
@@ -20,9 +21,12 @@ export function ExpertPortrait({
   return (
     <div className="relative aspect-[4/5] w-full overflow-hidden bg-mist">
       {hasImage ? (
-        <img
+        <Image
           src={src}
           alt={alt}
+          fill
+          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+          quality={90}
           className="absolute inset-0 h-full w-full object-cover grayscale-[8%]"
           style={{ objectPosition: imagePosition }}
           loading="lazy"

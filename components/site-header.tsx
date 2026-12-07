@@ -27,6 +27,8 @@ export function SiteHeader() {
           <img
             src="/lka-logo.png"
             alt="Liz Kamaruddin & Associates"
+            width={300}
+            height={300}
             className="h-11 w-auto max-w-[13.5rem] shrink-0 object-contain sm:h-12 sm:max-w-[17rem]"
           />
         </Link>

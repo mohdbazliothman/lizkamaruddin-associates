@@ -17,6 +17,7 @@ export function Reveal({ children, className, delay = 0 }: RevealProps) {
       viewport={{ once: true, amount: 0.22 }}
       transition={{ duration: 0.72, delay, ease: [0.22, 1, 0.36, 1] }}
       className={className}
+      data-scroll-reveal=""
     >
       {children}
     </motion.div>

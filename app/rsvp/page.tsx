@@ -5,6 +5,8 @@ import { academyLaunch as event } from "@/lib/academy-launch";
 import { AcademyRsvp } from "@/components/academy-rsvp";
 import { AcademyEntrance } from "@/components/academy-entrance";
 import { AcademyMusic } from "@/components/academy-music";
+import { JsonLd } from "@/components/json-ld";
+import { breadcrumbs, ORGANIZATION_ID } from "@/lib/seo";
 import styles from "@/app/academylaunch/invitation.module.css";
 
 const url = "https://www.lizkamaruddinassociates.com/rsvp";
@@ -38,6 +40,15 @@ const programme = [
 
 export default function AcademyLaunchPage() {
   return <AcademyEntrance className={styles.page}>
+    <JsonLd data={{ "@context": "https://schema.org", "@graph": [
+      breadcrumbs("Comms, Coffee & Conversation", "/rsvp"),
+      { "@type": "Event", "@id": `${url}#event`, name: event.title, url,
+        description, startDate: "2026-11-11T15:00:00+08:00", endDate: "2026-11-11T18:00:00+08:00",
+        eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+        organizer: { "@id": ORGANIZATION_ID },
+        location: { "@type": "Place", name: event.venue, address: event.address }
+      }
+    ] }} />
     <AcademyMusic />
     <a href="#rsvp" className={styles.skip}>Skip to RSVP</a>
     <section className={`${styles.sheet} ${styles.invitation}`} aria-label="Invitation">

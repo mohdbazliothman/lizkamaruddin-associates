@@ -1,0 +1,72 @@
+{
+  "measurements": [
+    {
+      "file": "/images/team/lka-team-group.png",
+      "originalBytes": 2266226,
+      "optimized828Bytes": 65936
+    },
+    {
+      "file": "/images/team/liz-kamaruddin.png",
+      "originalBytes": 314931,
+      "optimized828Bytes": 30356
+    },
+    {
+      "file": "/images/team/reed-samsudin.png",
+      "originalBytes": 283232,
+      "optimized828Bytes": 25902
+    }
+  ],
+  "dimensions": [
+    {
+      "route": "home",
+      "width": 390,
+      "height": 16127
+    },
+    {
+      "route": "home",
+      "width": 1440,
+      "height": 9023
+    },
+    {
+      "route": "team",
+      "width": 390,
+      "height": 4650
+    },
+    {
+      "route": "team",
+      "width": 1440,
+      "height": 2435
+    },
+    {
+      "route": "comms-academy",
+      "width": 390,
+      "height": 8034
+    },
+    {
+      "route": "comms-academy",
+      "width": 1440,
+      "height": 4629
+    },
+    {
+      "route": "courses",
+      "width": 390,
+      "height": 1681
+    },
+    {
+      "route": "courses",
+      "width": 1440,
+      "height": 1146
+    },
+    {
+      "route": "rsvp",
+      "width": 390,
+      "height": 3647
+    },
+    {
+      "route": "rsvp",
+      "width": 1440,
+      "height": 3382
+    }
+  ],
+  "fontFiles": 15
+}

@@ -1,0 +1,76 @@
+[
+  {
+    "url": "https://www.lizkamaruddinassociates.com/",
+    "status": 200,
+    "location": null,
+    "cache": "public, max-age=0, must-revalidate",
+    "title": "Liz Kamaruddin &amp; Associates | Strategic Communications Advisory",
+    "canonical": "https://www.example.com"
+  },
+  {
+    "url": "https://www.lizkamaruddinassociates.com/team",
+    "status": 200,
+    "location": null,
+    "cache": "public, max-age=0, must-revalidate",
+    "title": "Meet the Experts | Liz Kamaruddin &amp; Associates",
+    "canonical": "https://www.example.com/team"
+  },
+  {
+    "url": "https://www.lizkamaruddinassociates.com/comms-academy",
+    "status": 200,
+    "location": null,
+    "cache": "public, max-age=0, must-revalidate",
+    "title": "Comms Academy | Liz Kamaruddin &amp; Associates",
+    "canonical": "https://www.example.com/comms-academy"
+  },
+  {
+    "url": "https://www.lizkamaruddinassociates.com/courses",
+    "status": 200,
+    "location": null,
+    "cache": "public, max-age=0, must-revalidate",
+    "title": "Courses | LK&amp;A Comms Academy",
+    "canonical": "https://www.lizkamaruddinassociates.com/courses"
+  },
+  {
+    "url": "https://www.lizkamaruddinassociates.com/rsvp",
+    "status": 200,
+    "location": null,
+    "cache": "public, max-age=0, must-revalidate",
+    "title": "Comms, Coffee &amp; Conversation | LK&amp;A Comms Academy",
+    "canonical": "https://www.lizkamaruddinassociates.com/rsvp"
+  },
+  {
+    "url": "https://www.lizkamaruddinassociates.com/robots.txt",
+    "status": 404,
+    "location": null,
+    "cache": "public, max-age=0, must-revalidate",
+    "title": "404: This page could not be found.",
+    "canonical": "https://www.example.com"
+  },
+  {
+    "url": "https://www.lizkamaruddinassociates.com/sitemap.xml",
+    "status": 404,
+    "location": null,
+    "cache": "public, max-age=0, must-revalidate",
+    "title": "404: This page could not be found.",
+    "canonical": "https://www.example.com"
+  },
+  {
+    "url": "https://www.lizkamaruddinassociates.com/academylaunch",
+    "status": 308,
+    "location": "/rsvp",
+    "cache": "public, max-age=0, must-revalidate"
+  },
+  {
+    "url": "https://lizkamaruddinassociates.com/",
+    "status": 308,
+    "location": "https://www.lizkamaruddinassociates.com/",
+    "cache": "public, max-age=0, must-revalidate"
+  },
+  {
+    "url": "http://www.lizkamaruddinassociates.com/",
+    "status": 308,
+    "location": "https://www.lizkamaruddinassociates.com/",
+    "cache": null
+  }
+]

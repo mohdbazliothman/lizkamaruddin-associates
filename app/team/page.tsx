@@ -1,38 +1,33 @@
-import type { Metadata } from "next";
+import { JsonLd } from "@/components/json-ld";
+import { breadcrumbs, ORGANIZATION_ID, SITE_URL, pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { ArrowRight, Mail } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { TeamReveal } from "@/components/team-reveal";
 
-export const metadata: Metadata = {
-  title: "Meet the Experts | Liz Kamaruddin & Associates",
-  description:
-    "Meet the Liz Kamaruddin & Associates team of strategic communications, crisis communications, digital, AI, CSR and advisory specialists.",
-  alternates: {
-    canonical: "https://www.example.com/team"
-  },
-  openGraph: {
-    title: "Meet the Experts | Liz Kamaruddin & Associates",
-    description:
-      "A boutique advisory team supporting leaders and organisations through moments that matter.",
-    url: "https://www.example.com/team",
-    type: "website",
-    images: [
-      {
-        url: "/images/team/lka-team-group.png",
-        width: 1200,
-        height: 900,
-        alt: "Liz Kamaruddin & Associates team"
-      }
-    ]
-  }
-};
+export const metadata = pageMetadata("/team", "Meet the Experts | Liz Kamaruddin & Associates",
+  "Meet LK&A's experienced practitioners in strategic communications, crisis counsel, reputation, AI and stakeholder engagement.");
+const people = [
+  ["liz", "Liz Kamaruddin", "Founder and Principal"],
+  ["raja-emylia", "Raja Emylia", "Associate"],
+  ["reed", "Reed Samsudin", "Crisis & Communications Specialist"],
+  ["bazli", "Mohd Bazli Othman", "AI, Social Media and Comms Expert"],
+  ["ilya-harith", "Ilya Harith", "Strategy and Comms Expert"],
+  ["amani", "Nur Amani Abd Hadi", "Junior Associate"]
+];
 
 export default function TeamPage() {
   const year = new Date().getFullYear();
 
   return (
     <main className="min-h-screen overflow-hidden">
+      <JsonLd data={{ "@context": "https://schema.org", "@graph": [
+        breadcrumbs("Meet the Experts", "/team"),
+        ...people.map(([id, name, jobTitle]) => ({
+          "@type": "Person", "@id": `${SITE_URL}/team#person-${id}`, name, jobTitle,
+          worksFor: { "@id": ORGANIZATION_ID }, url: `${SITE_URL}/team`
+        }))
+      ] }} />
       <SiteHeader />
 
       <section className="relative isolate px-5 pb-14 pt-28 sm:px-8 lg:px-10 lg:pb-20 lg:pt-36">
@@ -86,6 +81,10 @@ export default function TeamPage() {
             <img
               src="/lka-logo.png"
               alt="Liz Kamaruddin & Associates logo"
+              width={300}
+              height={300}
+              loading="lazy"
+              decoding="async"
               className="h-16 w-auto object-contain"
             />
             <p className="mt-4 text-base font-semibold text-ink">Liz Kamaruddin & Associates</p>

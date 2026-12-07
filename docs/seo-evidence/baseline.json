@@ -1,0 +1,448 @@
+{
+  "base": "http://localhost:3060",
+  "measuredAt": "2026-12-07T13:42:39.843Z",
+  "pages": [
+    {
+      "route": "/",
+      "status": 200,
+      "title": "Liz Kamaruddin & Associates | Strategic Communications Advisory",
+      "description": "Boutique strategic communications advisory supporting boards, senior leaders and communication teams in reputation management, crisis preparedness, stakeholder engagement, coaching and capability development.",
+      "canonical": "https://www.example.com/",
+      "ogUrl": "https://www.example.com",
+      "ogTitle": "Liz Kamaruddin & Associates | Strategic Communications Advisory",
+      "ogImage": "https://www.example.com/images/team/liz-kamaruddin-executive-portrait.png",
+      "twitterTitle": "Liz Kamaruddin & Associates | Strategic Communications Advisory",
+      "h1": [
+        "Strategic Communications for Moments That Matter"
+      ],
+      "hiddenH1": true,
+      "bodyText": "BOUTIQUE STRATEGIC COMMUNICATIONS ADVISORY Strategic Communications for Moments That Matter Liz Kamaruddin & Associates has advised and coached boards, senior leaders and communications teams on reputation, stakeholder engagement, transformation and crisis preparedness. Book a Consultation Explore Our Expertise STRATEGIC SIGNAL MAP Strategy, message and impact across critical audiences. CEOs & Leaders Board Media Government Investors STRATEGY MESSAGE IMPACT 50+ Years Combined Experience Senior Corporate & Public-Sector Expertise Regional and Global Communications Experience Leadership Coach & Executive Advisory SELECTED CLIENT EXPERIENCE Trusted Across Sectors and Mission-Critical Environments Our team has advised and supported leading organisations across energy, financial services, infrastructure, government, healthcare and professional services. 01 Energy Reputation and stakeholder communications in complex operating environments. 02 Financial Services Building trust and clarity in highly regulated environments. 03 Infrastructure Communicating major projects, transformation and stakeholder priorities. 04 Government Strategic communications for public institutions and policy environments. 05 Healthcare Protecting trust through clear leadership and stakeholder communications. 06 Professional Services Positioning expertise, leadership and reputation for knowledge-led firms. WHO WE ARE Seasoned Communications Counsel for Complex Environments Liz Kamaruddin & Associates is a team of seasoned communications professionals committed to strengthening leadership and organisational capabilities. Drawing on more than 50 years of combined experience in senior corporate and public-sector roles, we help organisations build stakeholder trust, anticipate emerging issues, and safeguard reputation before challenges escalate. Our team has coached and trained more than 50 C-suite executives, equipping senior leaders to communicate with clarity, lead with confidence, and engage stakeholders effectively in complex and high-stakes environments. Proven Track Record Senior-level experience managing reputational issues across corporate and public arenas locally, regionally and globally. Multi-Disciplinary Expertise Practical capability spanning communication audits, crisis preparedness, leadership coaching, stakeholder management and reputation strategy. Deep Practical Knowledge Hands-on experience managing issues that shape how organisations are viewed internally and externally. OUR MANTRA We help clients use communication as a strategic business asset - to manage crises, navigate disruption, articulate their position and preserve trust and permission to operate. OUR EXPERTISE Strategic Support Before, During and After Critical Moments 01 Strategic Communications Advisory Communication strategies aligned with organisational priorities, transformation agendas and stakeholder expectations. 02 Reputation & Issues Management Early identification, assessment and management of issues that may affect trust, credibility and permission to operate. 03 Crisis Preparedness & Response Crisis frameworks, simulations, leadership preparation and real-time communication support during high-pressure situations. 04 Stakeholder & Public Affairs Engagement strategies for boards, government, regulators, investors, employees, communities and other critical constituencies. 05 Communication Audits & Capability Development Reviews of communication structures, processes, channels, messaging and team capability, followed by practical recommendations. 06 Social Media & AI-Enabled Communications Strategic social media advisory, AI-enabled content workflows and communication automation that strengthen reach, responsiveness and measurable impact. COMMS ACADEMY BY LIZ KAMARUDDIN & ASSOCIATES Developing Leaders. Strengthening Organisations. A DIVISION OF LK&A Today’s leaders must do more than make the right decisions—they must communicate them with clarity, confidence, and credibility. Comms Academy, the capability-building arm of Liz Kamaruddin & Associates, equips executives, leadership teams, and communications professionals to lead through transformation, engage stakeholders effectively, and communicate with impact when it matters most. “Your leadership brand is shaped not by the title you hold, but by the trust you inspire, the clarity you bring, and the impact you leave behind.” Liz Kamaruddin Explore Comms Academy Discuss a Custom Programme 01 Executive Leadership Leadership communication, executive presence and coaching 02 Communication Teams Strategy, writing, stakeholder engagement and team capability 03 Media & Crisis Readiness Spokesperson preparation, simulations and crisis communication 04 AI for Communications AI-assisted workflows, social media strategy and communication measurement TEAM Meet the Experts Liz Kamaruddin & Associates brings together specialists across strategic communications, crisis communications, digital, AI, CSR and related disciplines. Meet Our Team Discover the Team WHO WE SUPPORT Strategic Support Across Sectors and Situations LEADERSHIP Boards and C-Suite Leaders Corporate Communications Teams INSTITUTIONS Government and Public Institutions Government-Linked Companies INDUSTRIES Energy and Infrastructure Financial Services Healthcare and Pharmaceuticals Telecommunications CRITICAL SITUATIONS Organisational Transformation Reputational Risk START A CONVERSATION Prepare Your Leaders and Organisation for the Moments That Matter Engage LK&A for strategic communications counsel, reputation advisory, stakeholder strategy and leadership preparedness. Book a Consultation Send an Enquiry CONTACT Begin a Confidential Conversation Enquiry details Share a little context and the firm can shape the right advisory conversation for your leadership, communication or reputation goals. hello@lizkamaruddinassociates.com Full Name Organisation Work Email Area of Interest Select an area Strategic Communications Advisory Reputation & Issues Management Crisis Preparedness & Response Stakeholder & Public Affairs Communication Audit Leadership Coaching Media Training Comms Academy Custom Training Programme Custom Corporate Programme Other Briefly tell us what your organisation is navigating. Submit Enquiry Liz Kamaruddin & Associates Strategic Communications for Moments That Matter About Expertise Comms Academy Team Clients Contact Privacy Policy hello@lizkamaruddinassociates.com © 2026 Liz Kamaruddin & Associates. All rights reserved.",
+      "jsonLd": [],
+      "links": [
+        "/",
+        "/#about",
+        "/#expertise",
+        "/comms-academy",
+        "/team",
+        "/#clients",
+        "/#contact",
+        "/#contact",
+        "#contact",
+        "#expertise",
+        "/comms-academy",
+        "/?areaOfInterest=Custom%20Training%20Programme#contact",
+        "/team",
+        "/team",
+        "#contact",
+        "#contact",
+        "#about",
+        "#expertise",
+        "/comms-academy",
+        "#team",
+        "#clients",
+        "#contact",
+        "#"
+      ],
+      "images": [
+        {
+          "src": "/lka-logo.png",
+          "alt": "Liz Kamaruddin & Associates",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fsectors%2Fsector-energy.webp&w=3840&q=75",
+          "alt": "Energy executives reviewing offshore operations from a control room.",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fsectors%2Fsector-financial-services.webp&w=3840&q=75",
+          "alt": "Financial services leadership team reviewing market and risk information.",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fsectors%2Fsector-infrastructure.webp&w=3840&q=75",
+          "alt": "Engineers reviewing a major rail infrastructure development.",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fsectors%2Fsector-government.webp&w=3840&q=75",
+          "alt": "Public-sector team discussing regional planning and policy.",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fsectors%2Fsector-healthcare.webp&w=3840&q=75",
+          "alt": "Healthcare leaders reviewing hospital operations information.",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fsectors%2Fsector-professional-services.webp&w=3840&q=75",
+          "alt": "Senior advisers and a client discussing business strategy.",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/_next/image?url=%2Fcomms-academy-logo.png&w=3840&q=75",
+          "alt": "LK&A Comms Academy",
+          "width": "1904",
+          "height": "609"
+        },
+        {
+          "src": "/images/team/lka-team-group.png",
+          "alt": "Liz Kamaruddin & Associates team group portrait",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/lka-logo.png",
+          "alt": "Liz Kamaruddin & Associates signature logo",
+          "width": null,
+          "height": null
+        }
+      ],
+      "overflow390": false,
+      "overflow1440": false
+    },
+    {
+      "route": "/team",
+      "status": 200,
+      "title": "Meet the Experts | Liz Kamaruddin & Associates",
+      "description": "Meet the Liz Kamaruddin & Associates team of strategic communications, crisis communications, digital, AI, CSR and advisory specialists.",
+      "canonical": "https://www.example.com/team",
+      "ogUrl": "https://www.example.com/team",
+      "ogTitle": "Meet the Experts | Liz Kamaruddin & Associates",
+      "ogImage": "https://www.example.com/images/team/lka-team-group.png",
+      "twitterTitle": "Liz Kamaruddin & Associates | Strategic Communications Advisory",
+      "h1": [
+        "Meet the Experts"
+      ],
+      "hiddenH1": true,
+      "bodyText": "OUR PEOPLE Meet the Experts Liz Kamaruddin & Associates brings together specialists across strategic communications, crisis communications, digital, AI, CSR and related disciplines to support leaders and organisations through moments that matter. Liz Kamaruddin Founder and Principal READ FULL PROFILE Raja Emylia Associate READ FULL PROFILE Reed Samsudin Crisis & Communications Specialist READ FULL PROFILE Mohd Bazli Othman AI, Social Media and Comms Expert READ FULL PROFILE Ilya Harith Strategy and Comms Expert READ FULL PROFILE Nur Amani Abd Hadi Junior Associate READ FULL PROFILE START A CONVERSATION Speak with the team about the communication challenges ahead. Contact LK&A Liz Kamaruddin & Associates Strategic Communications for Moments That Matter hello@lizkamaruddinassociates.com © 2026 Liz Kamaruddin & Associates. All rights reserved.",
+      "jsonLd": [],
+      "links": [
+        "/",
+        "/#about",
+        "/#expertise",
+        "/comms-academy",
+        "/team",
+        "/#clients",
+        "/#contact",
+        "/#contact",
+        "/#contact"
+      ],
+      "images": [
+        {
+          "src": "/lka-logo.png",
+          "alt": "Liz Kamaruddin & Associates",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/team/liz-kamaruddin.png",
+          "alt": "Liz Kamaruddin executive portrait",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/team/raja-emylia.png",
+          "alt": "Raja Emylia executive portrait",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/team/reed-samsudin.png",
+          "alt": "Reed Samsudin executive portrait",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/team/bazli.png",
+          "alt": "Mohd Bazli Othman executive portrait",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/team/ilya-harith.png",
+          "alt": "Ilya Harith executive portrait",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/team/amani.png",
+          "alt": "Nur Amani Abd Hadi executive portrait",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/lka-logo.png",
+          "alt": "Liz Kamaruddin & Associates logo",
+          "width": null,
+          "height": null
+        }
+      ],
+      "overflow390": false,
+      "overflow1440": false
+    },
+    {
+      "route": "/comms-academy",
+      "status": 200,
+      "title": "Comms Academy | Liz Kamaruddin & Associates",
+      "description": "Comms Academy is the dedicated capability-building division of Liz Kamaruddin & Associates, offering leadership programmes, communications team upskilling, AI for communications, media training and custom corporate programmes.",
+      "canonical": "https://www.example.com/comms-academy",
+      "ogUrl": "https://www.example.com/comms-academy",
+      "ogTitle": "Comms Academy | Liz Kamaruddin & Associates",
+      "twitterTitle": "Liz Kamaruddin & Associates | Strategic Communications Advisory",
+      "h1": [
+        "Comms Academy"
+      ],
+      "hiddenH1": true,
+      "bodyText": "LK&A CAPABILITY-BUILDING DIVISION Comms Academy Premium communication capability-building for leaders, spokespersons and communications teams navigating transformation, scrutiny and moments that matter. View Programmes Discuss a Custom Programme Built as a division, not a side offering. Comms Academy gives LK&A a dedicated platform for corporate learning journeys, executive workshops, future public programmes and structured communications certification pathways. LK&A COMMS ACADEMY WHAT WE BUILD Building the Communicators Organisations Need. Great communication is more than writing well or speaking confidently. It requires the ability to understand the organisation, read the environment, shape meaningful narratives and respond with judgement when it matters most. 01 THINK STRATEGICALLY. Understand what the organisation is trying to achieve — and how communication can help move it forward. 02 UNDERSTAND STAKEHOLDERS. Know who matters, what matters to them, and why. 03 TELL MEANINGFUL STORIES. Turn information, ideas and complexity into narratives people understand, remember and act on. 04 BE READY WHEN IT MATTERS. Communicate with clarity, confidence and sound judgement when the pressure is on. These four capabilities form the foundation of every LK&A Comms Academy learning journey. HOW WE BUILD IT Five Capability Pathways Each pathway can be delivered as a focused workshop, a multi-session learning journey or a customised corporate programme. 01 Leadership Programmes Executive-level programmes for leaders who need to communicate with clarity, credibility and influence. Spokesperson Media Training Effective Communication Skills Crisis Communication Management Public Speaking Mastery for Leaders Emotional Intelligence in Leadership Communication Cultural Sensitivity and Inclusive Communication Conflict Resolution and Communication Tactics Storytelling for Leadership Impact Evaluating Communication Effectiveness Visionary Leadership Communication 02 Communications Team Upskilling Practical capability-building for teams responsible for reputation, stakeholder engagement and organisational communications. Digital Communication and Social Media Management Internal Communications Best Practice Stakeholder and Issue Management Persuasive Writing and Messaging Cultural Competence in Communication Crisis Communication Simulations Building a Communication Strategy Change Management Communication Reputation Management Feedback and Performance Communication Visual Communication Techniques Listening Skills Non-Verbal Communication 03 AI for Communications Responsible, practical AI workflows for communication teams seeking speed, consistency and sharper measurement. Future Trends in AI and Communications AI-Assisted Communication Workflows AI in Social Media Strategy Measuring Communication Effectiveness with AI Tools 04 Media Training Focused preparation for spokespersons engaging media, public audiences and high-pressure stakeholder environments. Message Discipline Interview Preparation Bridging and Handling Difficult Questions Media Simulation and Feedback Crisis Spokesperson Readiness 05 Custom Corporate Programmes Tailored workshops and learning journeys designed around organisational priorities, audience needs and business context. Custom Workshops Executive Offsites Capability Roadmaps Team Coaching Speaking Engagements BUILT TO GROW A platform for future public programmes and registration. Public programmes Executive workshops Certification pathways Downloadable brochures Online registration CUSTOM CORPORATE PROGRAMMES Build the communication capability your organisation needs next. Speak with LK&A about a customised Comms Academy learning journey for leaders, spokespersons or communications teams. Discuss a Custom Programme",
+      "jsonLd": [],
+      "links": [
+        "/",
+        "/#about",
+        "/#expertise",
+        "/comms-academy",
+        "/team",
+        "/#clients",
+        "/#contact",
+        "/#contact",
+        "#programmes",
+        "/?areaOfInterest=Custom%20Training%20Programme#contact",
+        "/?areaOfInterest=Custom%20Training%20Programme#contact"
+      ],
+      "images": [
+        {
+          "src": "/lka-logo.png",
+          "alt": "Liz Kamaruddin & Associates",
+          "width": null,
+          "height": null
+        }
+      ],
+      "overflow390": false,
+      "overflow1440": false
+    },
+    {
+      "route": "/courses",
+      "status": 200,
+      "title": "Courses | LK&A Comms Academy",
+      "description": "Explore Think Comms and AI for Comms, two full-day communications programmes in Kuala Lumpur in January 2027.",
+      "canonical": "https://www.lizkamaruddinassociates.com/courses",
+      "ogUrl": "https://www.lizkamaruddinassociates.com/courses",
+      "ogTitle": "Courses | LK&A Comms Academy",
+      "ogImage": "https://www.lizkamaruddinassociates.com/academylaunch/sharing.png",
+      "twitterTitle": "Courses | LK&A Comms Academy",
+      "h1": [
+        "Courses"
+      ],
+      "hiddenH1": false,
+      "bodyText": "Courses Foundation · Full-day programme Think Comms The Fundamentals of Strategic Communications For new communications executives and junior practitioners. Learn to turn an organisational objective into a communications plan: identify who matters, shape the message and choose the right channel. 20 January 2027 · 9:00 am to 5:00 pm Liberal Latte, Wisma E&C, Jalan Dungun, Kuala Lumpur RM 2,000 per participant · Limited to 30 participants With Liz Kamaruddin View brochure (PDF) Intermediate · Full-day programme AI for Comms The Strategic Application of Artificial Intelligence in Communications For communications practitioners and managers. Use AI for research, stakeholder analysis and reputation monitoring while keeping professional judgement at the centre of decisions. 26 January 2027 · 9:00 am to 5:00 pm Liberal Latte, Wisma E&C, Jalan Dungun, Kuala Lumpur RM 2,000 per participant · Limited to 30 participants With Mohd Bazli View brochure (PDF)",
+      "jsonLd": [],
+      "links": [
+        "/course-brochures/think-comms.pdf",
+        "/course-brochures/ai-for-comms.pdf"
+      ],
+      "images": [
+        {
+          "src": "/academylaunch/logo-cream.svg",
+          "alt": "LK&A Comms Academy",
+          "width": "660",
+          "height": "148"
+        },
+        {
+          "src": "/_next/image?url=%2Fcourse-brochures%2Fthink-comms.jpg&w=1200&q=75",
+          "alt": "",
+          "width": "596",
+          "height": "843"
+        },
+        {
+          "src": "/_next/image?url=%2Fcourse-brochures%2Fai-for-comms.jpg&w=1200&q=75",
+          "alt": "",
+          "width": "596",
+          "height": "843"
+        }
+      ],
+      "overflow390": false,
+      "overflow1440": false
+    },
+    {
+      "route": "/rsvp",
+      "status": 200,
+      "title": "Comms, Coffee & Conversation | LK&A Comms Academy",
+      "description": "An invitation to the launch of LK&A Comms Academy. 11 November 2026, 3–6 PM at Liberal Latte, Damansara Heights.",
+      "canonical": "https://www.lizkamaruddinassociates.com/rsvp",
+      "ogUrl": "https://www.lizkamaruddinassociates.com/rsvp",
+      "ogTitle": "Comms, Coffee & Conversation | LK&A Comms Academy",
+      "ogImage": "https://www.lizkamaruddinassociates.com/academylaunch/sharing.png",
+      "twitterTitle": "Comms, Coffee & Conversation | LK&A Comms Academy",
+      "robots": "noindex, nofollow",
+      "h1": [
+        "Comms, Coffee &Conversation"
+      ],
+      "hiddenH1": false,
+      "bodyText": "Play music Skip to RSVP Comms, Coffee & Conversation An invitation to the launch of LK&A Comms Academy Dear Guest, You know the brief. You know the crisis call. And you’ve probably heard, “So... what’s our message?” more times than you care to remember. On 11 November, let’s talk about what it really takes to do Comms today. Join Liz Kamaruddin and a small gathering of communications and business leaders for good coffee, candid conversation and Comms Unscripted — a conversation between a CEO, a media powerhouse and a communicator. We’ll also introduce the LK&A Comms Academy and why we believe it’s time to build the next generation of strategic communicators. 11 NOV 2026 3 – 6 PM Time zone: Asia/Kuala_Lumpur LIBERAL LATTE WISMA E&C, 2 LORONG DUNGUN KIRI, DAMANSARA HEIGHTS BY PERSONAL INVITATION I’d love to have you at the table. Liz Kamaruddin Founder, LizKamaruddin&Associates RSVP Comms, Coffee & Conversation THE PROGRAMME 3:00 PM ARRIVAL & COFFEE 3:30 PM A FEW WORDS FROM LIZ 3:40 PM COMMS UNSCRIPTED A conversation with a CEO, a media powerhouse & a communicator 4:30 PM WHY WE BUILT THIS Introducing the LK&A Comms Academy 4:45 PM COFFEE, CONVERSATIONS & CONNECTIONS Will you join us? Please let us know whether you’ll be joining us. Attendance (required) Yes, I’ll be there Sorry, I’m unable to attend Full name (required) Email (required) Phone number (optional) Organisation (optional) Designation (optional) Leave blank Your details will be used to manage your RSVP and communicate with you about this event. Send RSVP",
+      "jsonLd": [],
+      "links": [
+        "#rsvp",
+        "#rsvp"
+      ],
+      "images": [
+        {
+          "src": "/_next/image?url=%2Facademylaunch%2Fcoffee-library.webp&w=3840&q=75",
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/academylaunch/logo-cream.svg",
+          "alt": "LK&A Comms Academy",
+          "width": "660",
+          "height": "148"
+        },
+        {
+          "src": "/academylaunch/logo-navy.svg",
+          "alt": "LK&A Comms Academy",
+          "width": "660",
+          "height": "148"
+        }
+      ],
+      "overflow390": false,
+      "overflow1440": false
+    }
+  ],
+  "performance": [
+    {
+      "width": 390,
+      "run": 0,
+      "lcp": 244,
+      "cls": 0,
+      "fcp": 188,
+      "ttfb": 6.800000011920929,
+      "jsBytes": 184628,
+      "resourceBytes": 236256
+    },
+    {
+      "width": 390,
+      "run": 1,
+      "lcp": 248,
+      "cls": 0.015292588635644191,
+      "fcp": 192,
+      "ttfb": 5.900000035762787,
+      "jsBytes": 184628,
+      "resourceBytes": 236256
+    },
+    {
+      "width": 390,
+      "run": 2,
+      "lcp": 252,
+      "cls": 0.01508462725546059,
+      "fcp": 188,
+      "ttfb": 6.299999952316284,
+      "jsBytes": 184628,
+      "resourceBytes": 236256
+    },
+    {
+      "width": 1440,
+      "run": 0,
+      "lcp": 268,
+      "cls": 0.0006802314078039266,
+      "fcp": 188,
+      "ttfb": 6.399999976158142,
+      "jsBytes": 194407,
+      "resourceBytes": 365158
+    },
+    {
+      "width": 1440,
+      "run": 1,
+      "lcp": 240,
+      "cls": 0.012305327314211996,
+      "fcp": 200,
+      "ttfb": 5.699999988079071,
+      "jsBytes": 194407,
+      "resourceBytes": 365158
+    },
+    {
+      "width": 1440,
+      "run": 2,
+      "lcp": 292,
+      "cls": 0.0017043131510416666,
+      "fcp": 188,
+      "ttfb": 6,
+      "jsBytes": 194407,
+      "resourceBytes": 365158
+    }
+  ],
+  "links": [
+    {
+      "href": "/robots.txt",
+      "status": 404
+    },
+    {
+      "href": "/sitemap.xml",
+      "status": 404
+    },
+    {
+      "href": "/academylaunch",
+      "status": 308,
+      "location": "/rsvp"
+    },
+    {
+      "href": "/academylaunch/calendar",
+      "status": 308,
+      "location": "/rsvp/calendar"
+    },
+    {
+      "href": "/rsvp/calendar",
+      "status": 200
+    },
+    {
+      "href": "/not-a-real-page",
+      "status": 404
+    },
+    {
+      "href": "/",
+      "status": 200
+    },
+    {
+      "href": "/#about",
+      "status": 200
+    },
+    {
+      "href": "/#expertise",
+      "status": 200
+    },
+    {
+      "href": "/comms-academy",
+      "status": 200
+    },
+    {
+      "href": "/team",
+      "status": 200
+    },
+    {
+      "href": "/#clients",
+      "status": 200
+    },
+    {
+      "href": "/#contact",
+      "status": 200
+    },
+    {
+      "href": "/?areaOfInterest=Custom%20Training%20Programme#contact",
+      "status": 200
+    },
+    {
+      "href": "/course-brochures/think-comms.pdf",
+      "status": 200
+    },
+    {
+      "href": "/course-brochures/ai-for-comms.pdf",
+      "status": 200
+    }
+  ]
+}

@@ -1,4 +1,5 @@
-import type { Metadata } from "next";
+import { JsonLd } from "@/components/json-ld";
+import { breadcrumbs, ORGANIZATION_ID, SITE_URL, pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { ArrowRight, Check, Download, Layers3, ShieldCheck, Sparkles, Target } from "lucide-react";
 import { Reveal } from "@/components/reveal";
@@ -30,25 +31,20 @@ const academyCapabilities = [
       "Communicate with clarity, confidence and sound judgement when the pressure is on."
   }
 ];
-export const metadata: Metadata = {
-  title: "Comms Academy | Liz Kamaruddin & Associates",
-  description:
-    "Comms Academy is the dedicated capability-building division of Liz Kamaruddin & Associates, offering leadership programmes, communications team upskilling, AI for communications, media training and custom corporate programmes.",
-  alternates: {
-    canonical: "https://www.example.com/comms-academy"
-  },
-  openGraph: {
-    title: "Comms Academy | Liz Kamaruddin & Associates",
-    description:
-      "Premium communication capability-building for leaders and communications teams.",
-    url: "https://www.example.com/comms-academy",
-    type: "website"
-  }
-};
+export const metadata = pageMetadata("/comms-academy", "Comms Academy | Liz Kamaruddin & Associates",
+  "Build communications capability with LK&A Comms Academy: leadership programmes, team upskilling, AI, media training and custom corporate programmes.", true);
 
 export default function CommsAcademyPage() {
   return (
     <main className="min-h-screen overflow-hidden">
+      <JsonLd data={{ "@context": "https://schema.org", "@graph": [
+        breadcrumbs("Comms Academy", "/comms-academy"),
+        ...academyDivisions.map((division, index) => ({
+          "@type": "Service", "@id": `${SITE_URL}/comms-academy#programme-${index + 1}`,
+          name: division.title, description: division.summary, provider: { "@id": ORGANIZATION_ID },
+          url: `${SITE_URL}/comms-academy`
+        }))
+      ] }} />
       <SiteHeader />
       <section className="relative isolate px-5 pb-16 pt-28 sm:px-8 lg:px-10 lg:pb-24 lg:pt-36">
         <div className="pointer-events-none absolute right-0 top-24 -z-10 h-[28rem] w-[28rem] rounded-full bg-gold/[0.12] blur-3xl" />
